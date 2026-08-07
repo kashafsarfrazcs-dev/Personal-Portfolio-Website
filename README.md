@@ -267,3 +267,66 @@ Chess game developed using Object-Oriented Programming concepts.
 ---
 
 # Project Structure
+```
+Personal-Portfolio-Website
+
+│
+├── index.html
+│
+├── style.css
+│
+├── script.js
+│
+└── assets
+└── screenshots
+
+```
+---
+
+# Screenshots
+
+Add portfolio screenshots here:
+
+
+assets/screenshots/
+
+
+Examples:
+
+- Hero Section
+- Skills Section
+- Project Showcase
+- Contact Section
+
+---
+
+# Contact
+
+Email:
+kashafsarfraz.cs@gmail.com
+
+
+GitHub:
+https://github.com/kashafsarfrazcs-dev
+
+
+LinkedIn:
+https://www.linkedin.com/in/kashaf-sarfraz-6b5b30418
+
+---
+
+# Future Improvements
+
+- Deploy live version using Vercel
+- Add project demo links
+- Add downloadable resume
+- Convert portfolio into React component architecture
+- Add additional animations and interactive sections
+
+---
+
+# License
+
+This project is open-source and available for learning and personal portfolio purposes.
+
+---
