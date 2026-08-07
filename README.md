@@ -6,12 +6,6 @@ This portfolio represents my experience in **Frontend Development, MERN Stack De
 
 ---
 
-## Live Website
-
-Coming Soon
-
----
-
 ## About Me
 
 Hi, I'm **Kashaf Sarfraz**, a Computer Science student at **FAST NUCES (2024–2028)** passionate about building modern web applications and exploring intelligent software systems.
