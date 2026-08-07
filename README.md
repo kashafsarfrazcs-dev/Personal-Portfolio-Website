@@ -275,22 +275,6 @@ Personal-Portfolio-Website
 └── screenshots
 
 ```
----
-
-# Screenshots
-
-Add portfolio screenshots here:
-
-
-assets/screenshots/
-
-
-Examples:
-
-- Hero Section
-- Skills Section
-- Project Showcase
-- Contact Section
 
 ---
 
